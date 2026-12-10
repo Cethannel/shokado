@@ -32,3 +32,4 @@ editors/sublime/*.tmPreferences
 /editors/zed/extension.wasm
 /editors/zed/grammars/
 /editors/zed/tree-sitter-bento/src/
+/result
