@@ -55,6 +55,7 @@
           runHook preInstall
           make $makeFlags install
           install -Dm755 -t $out/bin skd-* bto-*
+		  install -Dm644 -t $out/bin .build/*/std.sbc
           runHook postInstall
         '';
 
